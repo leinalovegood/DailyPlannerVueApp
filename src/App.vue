@@ -19,7 +19,7 @@ const starterTasks = [
   { id: 4, title: 'Go for an evening walk', category: 'Wellbeing', done: false },
 ]
 
-function normalizeCategory(value) {
+function normalizeCategory(value) { //first comment
   return String(value ?? '').trim().replace(/\s+/g, ' ').slice(0, 30)
 }
 
